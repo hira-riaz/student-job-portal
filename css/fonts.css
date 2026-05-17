@@ -1,0 +1,15 @@
+/* ============================================
+   TalentBridge - Self-Hosted Font Stack
+   No external requests - loads instantly
+   ============================================ */
+
+/* Syne replacement: use a geometric sans stack */
+/* DM Sans replacement: use a clean system sans stack */
+
+:root {
+  --font-display: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  --font-body:    'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Optional: if you want to keep Syne/DM Sans, install them locally.
+   For fastest loading, the system stack above is zero-latency. */
