@@ -1,7 +1,4 @@
-# TalentBridge — Student Job Portal
-## Web Engineering CEP · MUET Jamshoro · Semester 7
-
----
+# TalentBridge, A Student Job Portal
 
 ## Quick Setup (5 Minutes)
 
@@ -104,18 +101,7 @@ student-job-portal/
 - Role-based access control (student / employer / admin)
 - Duplicate application prevention (UNIQUE constraint)
 - Session validation on every protected page
-- `.htaccess` security headers
-
----
-
-## CEP Rubric Coverage
-| Rubric | Feature | File(s) |
-|---|---|---|
-| R1 UI/UX | Responsive design, Bootstrap, custom CSS | css/style.css |
-| R2 Auth | Register, Login, Sessions, Roles | login.php, register.php, php/config.php |
-| R3 Jobs | Post, search, filter, deadline | student/browse.php, employer/post-job.php |
-| R4 Apply | Apply, track status, admin moderation | student/applications.php, employer/applications.php, admin/ |
-| R5 Viva | Be ready to explain each file's logic | All files |
+- `.htaccess` security header
 
 ---
 
@@ -125,7 +111,3 @@ student-job-portal/
 3. **employer_profiles** — company name, industry, size
 4. **jobs** — all listings with type, deadline, location
 5. **applications** — student→job link with status tracking
-
----
-
-*Built for Web Engineering Complex Engineering Problem · MUET Jamshoro 2025*
